@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Love Nature</title>
+    <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+    <div id="main">
+        <div class="container">
+            <nav>
+                <img src="./img/logo.png" alt="" class="logo">
+                <ul class="nav-list">
+                    <li><a href="#main">Home</a></li>
+                    <li><a href="#services">What We Do</a></li>
+                    <li><a href="#about-us">Our Story</a></li>
+                    <li><a href="#questions">Get in Touch</a></li>
+                    <li><button class="btn btn-secondary">+91 7022443306</button></li>
+                </ul>
+                <img src="./img/menu.svg" alt="" class="menu-btn">
+            </nav>
+
+            <div class="main-content">
+                <h1 class="intro-heading">
+                    reconnect with
+                </h1>
+                <h1 class="main-heading">
+                    nature
+                </h1>
+                <p>
+                    Step outside. Breathe deeper. Live better.
+                </p>
+                <a href="#services" class="btn btn-primary">Begin Your Journey</a>
+            </div>
+        </div>
+    </div>
+
+    <section id="services">
+        <div class="container">
+            <div class="section-title">
+                <h1>How We Help You</h1>
+                <div class="line"></div>
+            </div>
+            <div class="services">
+                <div class="service">
+                    <img src="./img/service-1.png" alt="">
+                    <h3>Wellness Experiences</h3>
+                    <p>
+                       Find balance through meditation, forest walks, and mindful outdoor activities that nurture your body and mind.
+                    </p>
+                </div>
+                <div class="service">
+                    <img src="./img/service-2.png" alt="">
+                    <h3>Scenic Expeditions</h3>
+                    <p>
+                        Journey through breathtaking landscapes with carefully curated adventures for every level of explorer.
+                    </p>
+                </div>
+                <div class="service">
+                    <img src="./img/service-3.png" alt="">
+                    <h3>Nature Immersion</h3>
+                    <p>
+                        Experience the healing power of mountains, fresh air, and untouched wilderness in thoughtfully designed escapes.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="testimonial">
+        <div class="container">
+            <img src="./img/quote.png " alt="">
+            <h1>
+                "Working with this team felt like a breath of fresh air. They understood our vision immediately and delivered something we're truly proud of."
+            </h1>
+            <div class="profile">
+                <img src="./img/Mohammed_yaseen.jpg" alt="">
+                <h4>Mohammed Yaseen</h4>
+            </div>
+        </div>
+    </section>
+
+    <section id="about-us">
+        <div class="container">
+            <div class="about-content">
+                <h4>ABOUT US</h4>
+                <h1>
+                    Experience the healing power of mountains, fresh air, and untouched wilderness in thoughtfully designed escapes.
+                </h1>
+                <p>Founded by people who love the outdoors, we bring that same clarity and intention to every project. Nature teaches us to be patient, intentional, and honest — values we carry into every design decision we make.</p>
+                <a href="" class="btn btn-primary">Start a Conversation</a>
+            </div>
+            <div class="about-image">
+                <img src="./img/about.png" alt="">
+            </div>
+        </div>
+    </section>
+
+    <section id="questions">
+        <div class="container">
+            <h1>Ready to Reconnect with Nature?</h1>
+            <p>Take the first step toward peaceful retreats, breathtaking adventures, and unforgettable experiences in the great outdoors.</p>
+             <a href="" class="btn btn-primary">Start a Conversation</a>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <ul class="footer-links">
+                <li><a href="#main">Home</a></li>
+                <li><a href="#services">What We Do</a></li>
+                <li><a href="#about-us">Our Story</a></li>
+                <li><a href="#questions">Get in Touch</a></li>
+            </ul>
+            <img src="./img/logo-colored.png" alt="" class="footer-logo">
+            <p>Love Nature by Mohammed Yaseen</p>
+        </div>
+    </footer>
+    
+    <script>
+        const navBtn = document.querySelector('.menu-btn')
+        const navList = document.querySelector('.nav-list')
+
+        navBtn.addEventListener("click",function(){
+            navList.classList.toggle("active");
+        })
+    </script>
+</body>
+
+
+</html>

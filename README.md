@@ -29,7 +29,6 @@ This project emphasizes writing clean, maintainable code and building responsive
 
 * HTML5
 * CSS3
-* Vanilla JavaScript
 
 ---
 
@@ -90,13 +89,13 @@ Building this project helped me improve my understanding of:
 Clone the repository
 
 ```bash
-git clone https://github.com/your-username/love-nature.git
+git clone https://github.com/MohammedYaseen31/Love_Nature.git
 ```
 
 Navigate into the project folder
 
 ```bash
-cd love-nature
+cd love_nature
 ```
 
 Open the project by launching `index.html` in your preferred web browser.
